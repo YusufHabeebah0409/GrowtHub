@@ -1,0 +1,31 @@
+<nav>
+    <div class="nav-logo">
+        <img src="assets/images/growthub.png" alt="Logo">
+    </div>
+
+    <div class="nav-link">
+        <a href="">Home</a>
+        <a href="">Courses</a>
+        <a href="">Become an instructor</a>
+        <button>
+            <a href="">Register</a>
+        </button>
+    </div>
+    <div class="nav-icon">
+        <a href="">
+            <mat-icon>shopping_cart</mat-icon>
+        </a>
+        <button class="openbtn" (click)="openNav()">
+            <mat-icon>account_circle</mat-icon>
+        </button>
+    </div>
+</nav>
+
+<div id="mySidepanel" class="sidepanel">
+    <a href="javascript:void(0)" class="closebtn" (click)="closeNav()">&times;</a>
+    <a href="#">My Learning </a>
+    <a href="#">Instructors Dashboard</a>
+    <button>
+        <a href="#">Logout</a>
+    </button>
+</div>

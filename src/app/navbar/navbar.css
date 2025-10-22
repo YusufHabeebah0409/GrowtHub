@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav {
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 40px; 
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  height: 80px; 
+}
+
+
+.nav-logo img {
+  width: 160px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo img:hover {
+  transform: scale(1.05);
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-link a {
+  text-decoration: none;
+  color: #2C3E50;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link a:hover {
+  color: #00A884;
+}
+
+.nav-link button {
+  background-color: transparent;
+  border: 1px solid #00A884;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-link button a {
+  color:#00a884;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-link button:hover {
+  background-color: #fff;
+  transform: translateY(-2px);
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-icon mat-icon {
+  font-size: 26px;
+  color: #00a884;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.nav-icon mat-icon:hover {
+  color: #ffc107;
+  transform: scale(1.1);
+}
+
+
+.sidepanel {
+  height: 250px; 
+  width: 0; 
+  position: fixed;
+  z-index: 200; 
+  top: 70px;
+  right: 0;
+  background-color: #00a884;
+  overflow-x: hidden;
+  padding-top: 80px; 
+  transition: width 0.5s ease;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.sidepanel a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 20px;
+  color:#ffc107;
+  display: block;
+  transition: 0.3s;
+}
+.sidepanel button {
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-left: 30px;
+  padding: 10px 20px;
+}
+
+.sidepanel button:hover {
+  background-color: darkred;
+}
+.sidepanel button a {
+  color: white;
+  text-decoration: none;
+  padding: 0;
+}
+.sidepanel a:hover {
+  color: #f1f1f1;
+}
+
+.sidepanel .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+.openbtn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color: transparent;
+  color: white;
+  padding:  15px;
+  border: none;
+}
+
+
