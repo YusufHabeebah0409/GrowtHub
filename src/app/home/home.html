@@ -1,1 +1,264 @@
-<p>home works!</p>
+<app-navbar></app-navbar>
+<div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+        <div class="carousel-item active  ">
+            <img src="https://images.unsplash.com/photo-1613151096599-b234757eb4d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxvbmxpbmUlMjBsZWFybmluZyUyMHN0dWRlbnRzfGVufDF8fHx8MTc2MTA0Mzk2NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                class="d-block w-100" alt="...">
+            <h3>Start Your Learning Journey</h3>
+            <p>Discover thousands of courses from expert instructors</p>
+            <button>Start Learning</button>
+        </div>
+        <div class="carousel-item ">
+            <img src="https://images.unsplash.com/photo-1758270704534-fd9715bffc0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBjbGFzc3Jvb20lMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc2MTA1ODk1N3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                class="d-block w-100 " alt="..." width="300px">
+            <h3>Learn at Your Own Pace</h3>
+            <p>Build skills for today and tomorrow</p>
+            <button>Start Learning</button>
+
+
+
+        </div>
+        <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1530565389385-0486c38595f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwbGVhcm5pbmclMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzYxMDU4OTU3fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                class="d-block w-100" alt="...">
+            <h3>Unlock Your Potential</h3>
+            <p>Join a community of learners and achieve your goals</p>
+            <button>Start Learning</button>
+
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+<section class="featured-courses">
+    <h2>Featured Courses</h2>
+    <p>Explore our top-rated courses and start learning today</p>
+
+    <div class="featured-card">
+        <p>There is no courses yet </p>
+    </div>
+    <div class="featured-btn">
+        <button>See More Courses</button>
+    </div>
+</section>
+
+<div class="container-1">
+    <div class="content">
+        <!-- Book Icon -->
+        <div class="icon-wrapper">
+            <div class="icon-circle">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Title -->
+        <h1 class="title">About LearnHub</h1>
+
+        <!-- Subtitle -->
+        <p class="subtitle">Transforming lives through accessible, world-class education</p>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+            <div *ngFor="let stat of stats" class="stat-card">
+                <!-- Icon Circle -->
+                <div class="stat-icon-circle">
+                    <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <ng-container [ngSwitch]="stat.icon">
+                            <!-- Users Icon -->
+                            <g *ngSwitchCase="'users'">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </g>
+                            <!-- Book Open Icon -->
+                            <g *ngSwitchCase="'book'">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                            </g>
+                            <!-- Award Icon -->
+                            <g *ngSwitchCase="'award'">
+                                <circle cx="12" cy="8" r="7"></circle>
+                                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                            </g>
+                            <!-- Globe Icon -->
+                            <g *ngSwitchCase="'globe'">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                </path>
+                            </g>
+                        </ng-container>
+                    </svg>
+                </div>
+
+                <!-- Value -->
+                <div class="stat-value">{{ stat.value }}</div>
+
+                <!-- Label -->
+                <div class="stat-label">{{ stat.label }}</div>
+            </div>
+        </div>
+    </div>
+    <!-- About Section 2 -->
+    <div class="about-grid">
+        <div class="about-content">
+            <h3 class="about-heading">Empowering Learners Worldwide</h3>
+            <p class="about-text">
+                LearnHub is more than just an online learning platform. We're a global community
+                of passionate learners and expert instructors dedicated to making education accessible,
+                engaging, and transformative.
+            </p>
+            <p class="about-text">
+                Whether you're looking to advance your career, explore a new hobby, or gain new skills,
+                we provide the tools, resources, and support you need to succeed.
+            </p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-value">100%</div>
+                    <div class="feature-label">Online</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-value">Lifetime</div>
+                    <div class="feature-label">Access</div>
+                </div>
+            </div>
+        </div>
+        <div class="about-image-container">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1758691737138-7b9b1884b1db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjZWxlYnJhdGlvbiUyMHN1Y2Nlc3MlMjBoYXBweSUyMHBlb3BsZXxlbnwxfHx8fDE3NjA5NjE0OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080"
+                    alt="Celebration of success" class="about-image" />
+                <div class="image-badge">
+                    <span class="badge-icon">🎓</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="features-section">
+        <div class="feature-card">
+            <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                        stroke-width="2">
+                        <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0-18 0" />
+                        <path d="M12 7v5l3 3" />
+                    </g>
+                </svg>
+            </div>
+            <h3>Learn at Your Pace</h3>
+            <p>Access courses 24/7 and learn on your schedule with lifetime access to materials.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                    <g fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="9" r="7" />
+                        <path stroke-linecap="round"
+                            d="m7.351 15l-.637 2.323c-.628 2.292-.942 3.438-.523 4.065c.147.22.344.396.573.513c.652.332 1.66-.193 3.675-1.243c.67-.35 1.006-.524 1.362-.562a2 2 0 0 1 .398 0c.356.038.691.213 1.362.562c2.015 1.05 3.023 1.575 3.675 1.243c.229-.117.426-.293.573-.513c.42-.627.105-1.773-.523-4.065L16.649 15" />
+                    </g>
+                </svg>
+            </div>
+            <h3>Expert Instructors</h3>
+            <p>Learn from industry professionals with years of real-world experience.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon-circle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14">
+                    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                        stroke-width="1">
+                        <path d="M9.5 3.5h4v4" />
+                        <path d="M13.5 3.5L7.85 9.15a.5.5 0 0 1-.7 0l-2.3-2.3a.5.5 0 0 0-.7 0L.5 10.5" />
+                    </g>
+                </svg>
+            </div>
+            <h3>Career Growth</h3>
+            <p>Build skills that matter and advance your career with certifications.</p>
+        </div>
+    </section>
+
+    <!-- HTML -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <!-- Decorative star top-right -->
+            <svg class="star-decoration star-top-right" viewBox="0 0 100 100" fill="none">
+                <path d="M50 10 L55 45 L90 50 L55 55 L50 90 L45 55 L10 50 L45 45 Z" fill="rgba(255,255,255,0.15)" />
+                <circle cx="30" cy="30" r="8" fill="rgba(255,255,255,0.15)" />
+                <circle cx="70" cy="70" r="5" fill="rgba(255,255,255,0.15)" />
+            </svg>
+
+            <!-- Decorative star bottom-left -->
+            <svg class="star-decoration star-bottom-left" viewBox="0 0 100 100" fill="none">
+                <path d="M50 10 L55 45 L90 50 L55 55 L50 90 L45 55 L10 50 L45 45 Z" fill="rgba(255,255,255,0.15)" />
+                <circle cx="30" cy="30" r="8" fill="rgba(255,255,255,0.15)" />
+                <circle cx="70" cy="70" r="5" fill="rgba(255,255,255,0.15)" />
+            </svg>
+
+            <div class="cta-content">
+                <h2 class="cta-title">
+                    Ready to be more<br>productive with LearnHub?
+                </h2>
+
+                <p class="cta-subtitle">
+                    Join thousands of learners who are advancing their careers and<br>achieving their goals.
+                </p>
+
+                <button class="cta-button">Get started</button>
+
+                <div class="cta-features">
+                    <span class="feature-item">
+                        <svg class="checkmark" viewBox="0 0 20 20" fill="none">
+                            <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        No credit card required
+                    </span>
+                    <span class="feature-separator">•</span>
+                    <span class="feature-item">
+                        <svg class="checkmark" viewBox="0 0 20 20" fill="none">
+                            <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        7-day free trial
+                    </span>
+                    <span class="feature-separator">•</span>
+                    <span class="feature-item">
+                        <svg class="checkmark" viewBox="0 0 20 20" fill="none">
+                            <path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        Cancel anytime
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+</div>
+ <footer>
+        <div>
+        <div class="footer-top">
+            <div class="footer-logo">
+        <img src="assets/images/growthub.png" alt="Logo">
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">© 2025 LearnHub. All rights reserved.</p>
+        </div>
+</div>
+
+</footer>

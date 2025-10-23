@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
-import { Navbar } from './navbar/navbar';
+import { Home } from './home/home';
 
 export const routes: Routes = [
-    { path: 'nav', component: Navbar, title:'Navbar Page '}
+    {path: '', component: Home, title:'Home' }
 ];
